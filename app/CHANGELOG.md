@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [5.2.2](https://github.com/UN-OCHA/tools-snap-service/compare/v5.1.4...v5.2.2) (2026-12-09)
+
+
+### Bug Fixes
+
+* chore(deps-dev): Bump cross-spawn from 7.0.6 to 7.1.2 ([PR 332](https://github.com/UN-OCHA/tools-snap-service/pull/332))
+* chore(deps): Bump minimatch from 11.0.4 to 11.0.10 ([PR 331](https://github.com/UN-OCHA/tools-snap-service/pull/331))
+* chore(deps): Bump glob from 14.0.2 to 14.0.6 ([PR 330](https://github.com/UN-OCHA/tools-snap-service/pull/330))
+* **security:** Bump puppeteer to v26.0.0. ([75ecd8f](https://github.com/UN-OCHA/tools-snap-service/commit/75ecd8f56f81ce8be1e1b89fc2735addab936923))
+* **security:** Run `npm audit fix` locally for glob. ([d4ad95e](https://github.com/UN-OCHA/tools-snap-service/commit/d4ad95e25a75952ceb27af0423c9d745d24df34b))
+
+
 ### [5.2.1](https://github.com/UN-OCHA/tools-snap-service/compare/v5.1.4...v5.2.1) (2026-11-16)
 
 * **security:** Bump yaml-js and pm2. ([cc66389](https://github.com/UN-OCHA/tools-snap-service/commit/cc66389e1a36d33c996de3777b4cc631391874f5))
